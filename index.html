@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Big Al Home Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <div class="logo">
+        <span class="logo-big">BIG AL</span>
+        <span class="logo-sub">HOME SERVICES</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#why">Why Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact" class="nav-cta">Get a Quote</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services" onclick="closeMobile()">Services</a>
+      <a href="#why" onclick="closeMobile()">Why Us</a>
+      <a href="#gallery" onclick="closeMobile()">Gallery</a>
+      <a href="#contact" onclick="closeMobile()">Get a Quote</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-stripe s1"></div>
+      <div class="hero-stripe s2"></div>
+      <div class="hero-stripe s3"></div>
+      <div class="water-drops" id="drops"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">Licensed &amp; Insured · Serving Greater Toronto</div>
+      <h1 class="hero-title">
+        <span class="line1">YOUR HOME.</span>
+        <span class="line2">SPOTLESS.</span>
+      </h1>
+      <p class="hero-desc">Professional pressure washing, window cleaning, gutter clearing, and more — done right the first time by Big Al and his crew.</p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Get a Free Quote</a>
+        <a href="#services" class="btn-ghost">See Our Services</a>
+      </div>
+    </div>
+    <div class="hero-phone">
+      <a href="tel:+14165550199">📞 (416) 555-0199</a>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item"><span class="trust-num">500+</span><span class="trust-label">Happy Clients</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-num">12 YRS</span><span class="trust-label">Experience</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-num">100%</span><span class="trust-label">Satisfaction Guarantee</span></div>
+      <div class="trust-divider"></div>
+      <div class="trust-item"><span class="trust-num">5★</span><span class="trust-label">Average Rating</span></div>
+    </div>
+  </div>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="section-header">
+      <p class="section-eyebrow">What We Do</p>
+      <h2 class="section-title">Our Services</h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-card" style="--delay:0s">
+        <div class="service-icon">💧</div>
+        <h3>Pressure Washing</h3>
+        <p>Driveways, decks, siding, fences, patios — we blast years of grime away with professional-grade equipment.</p>
+        <ul>
+          <li>Driveways &amp; walkways</li>
+          <li>Decks &amp; patios</li>
+          <li>Home siding &amp; brick</li>
+          <li>Fences &amp; retaining walls</li>
+        </ul>
+      </div>
+      <div class="service-card featured" style="--delay:0.1s">
+        <div class="service-badge">Most Popular</div>
+        <div class="service-icon">🪟</div>
+        <h3>Window Cleaning</h3>
+        <p>Crystal clear windows inside and out, including screens and tracks. We leave no streaks behind.</p>
+        <ul>
+          <li>Interior &amp; exterior glass</li>
+          <li>Screen cleaning</li>
+          <li>Track &amp; sill detail</li>
+          <li>High-reach windows</li>
+        </ul>
+      </div>
+      <div class="service-card" style="--delay:0.2s">
+        <div class="service-icon">🍂</div>
+        <h3>Gutter Cleaning</h3>
+        <p>Clogged gutters cause real damage. We clear them out and flush your downspouts so water flows freely.</p>
+        <ul>
+          <li>Full gutter clearing</li>
+          <li>Downspout flushing</li>
+          <li>Debris removal &amp; haul-away</li>
+          <li>Gutter condition report</li>
+        </ul>
+      </div>
+      <div class="service-card" style="--delay:0.3s">
+        <div class="service-icon">🏠</div>
+        <h3>Exterior House Wash</h3>
+        <p>Soft-wash treatment for your entire home exterior — safe for all siding types, removes mold, mildew, and algae.</p>
+        <ul>
+          <li>Vinyl, brick &amp; stucco</li>
+          <li>Mold &amp; mildew removal</li>
+          <li>Eco-friendly solutions</li>
+          <li>Roof-line to foundation</li>
+        </ul>
+      </div>
+      <div class="service-card" style="--delay:0.4s">
+        <div class="service-icon">🚗</div>
+        <h3>Driveway Sealing</h3>
+        <p>After a deep clean, protect your asphalt or concrete with premium sealant — extends life and looks great.</p>
+        <ul>
+          <li>Asphalt sealing</li>
+          <li>Concrete coating</li>
+          <li>Crack filling</li>
+          <li>Seasonal scheduling</li>
+        </ul>
+      </div>
+      <div class="service-card" style="--delay:0.5s">
+        <div class="service-icon">✨</div>
+        <h3>Holiday &amp; Seasonal</h3>
+        <p>Pre-sale clean-ups, spring refreshes, post-winter wash-downs — we keep your property looking its best year round.</p>
+        <ul>
+          <li>Spring &amp; fall packages</li>
+          <li>Pre-sale deep cleans</li>
+          <li>Move-in / move-out</li>
+          <li>Custom bundles</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why" id="why">
+    <div class="why-inner">
+      <div class="why-text">
+        <p class="section-eyebrow light">Why Choose Us</p>
+        <h2 class="section-title light">Big Al Does It Right.</h2>
+        <p class="why-body">No subcontractors. No shortcuts. When you hire Big Al, you get Big Al — a hands-on owner who shows up on time, uses professional equipment, and stands behind every job.</p>
+        <div class="why-points">
+          <div class="why-point">
+            <div class="why-check">✓</div>
+            <div>
+              <strong>Owner-Operated</strong>
+              <p>Al personally oversees every job — your home is never handed off to strangers.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-check">✓</div>
+            <div>
+              <strong>Fully Insured</strong>
+              <p>$2M liability coverage. You're protected, always.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-check">✓</div>
+            <div>
+              <strong>Satisfaction Guarantee</strong>
+              <p>Not happy? We come back and make it right — at no extra charge.</p>
+            </div>
+          </div>
+          <div class="why-point">
+            <div class="why-check">✓</div>
+            <div>
+              <strong>Transparent Pricing</strong>
+              <p>Free quotes, no hidden fees, no upsell pressure.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-card-wrap">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Big Al transformed our driveway and deck. Looks better than when it was new. Super professional and the price was totally fair."</p>
+          <div class="review-author">— Sandra T., Mississauga</div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Hired Al for a full exterior wash and window clean before listing our house. Realtor said it made a huge difference. Sold in a week!"</p>
+          <div class="review-author">— Mike &amp; Denise R., Oakville</div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"Showed up on time, did incredible work, left the place spotless. I've tried three other companies before. Big Al is the one I'll keep calling."</p>
+          <div class="review-author">— James K., Etobicoke</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="section-header">
+      <p class="section-eyebrow">Before &amp; After</p>
+      <h2 class="section-title">Results That Speak</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-card gc1">
+        <div class="gallery-label">Driveway — Pressure Wash</div>
+      </div>
+      <div class="gallery-card gc2">
+        <div class="gallery-label">House Exterior — Soft Wash</div>
+      </div>
+      <div class="gallery-card gc3">
+        <div class="gallery-label">Window Cleaning</div>
+      </div>
+      <div class="gallery-card gc4">
+        <div class="gallery-label">Deck Restoration</div>
+      </div>
+      <div class="gallery-card gc5">
+        <div class="gallery-label">Gutter Clearing</div>
+      </div>
+      <div class="gallery-card gc6">
+        <div class="gallery-label">Fence Wash</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <div class="contact-text">
+        <p class="section-eyebrow">Ready to Get Started?</p>
+        <h2 class="section-title light">Get Your Free Quote Today</h2>
+        <p class="contact-body">Fill out the form and Big Al will get back to you within a few hours. No obligation, no pressure — just an honest quote from an honest guy.</p>
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <span class="ci-icon">📞</span>
+            <div>
+              <strong>Phone / Text</strong>
+              <a href="tel:+14165550199">(416) 555-0199</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:al@bigalhomeservices.ca">al@bigalhomeservices.ca</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <span class="ci-icon">📍</span>
+            <div>
+              <strong>Service Area</strong>
+              <span>Toronto, Mississauga, Oakville, Etobicoke &amp; surrounding GTA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="quote-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Smith" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="(416) 000-0000" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+        </div>
+        <div class="form-group">
+          <label for="service">Service Needed</label>
+          <select id="service" required>
+            <option value="" disabled selected>Select a service…</option>
+            <option>Pressure Washing</option>
+            <option>Window Cleaning</option>
+            <option>Gutter Cleaning</option>
+            <option>Exterior House Wash</option>
+            <option>Driveway Sealing</option>
+            <option>Seasonal / Bundle Package</option>
+            <option>Multiple / Not Sure</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message">Tell Us a Bit More</label>
+          <textarea id="message" rows="4" placeholder="Property size, specific concerns, preferred dates…"></textarea>
+        </div>
+        <button type="submit" class="btn-primary full">Send My Quote Request</button>
+        <div class="form-note">We respond within a few hours during business hours.</div>
+        <div class="form-success" id="successMsg">✅ Thanks! Big Al will be in touch soon.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-big">BIG AL</span>
+        <span class="logo-sub">HOME SERVICES</span>
+      </div>
+      <p class="footer-tagline">Keeping Greater Toronto homes clean since 2012.</p>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#why">About</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:+14165550199">(416) 555-0199</a>
+      </div>
+      <p class="footer-copy">© 2025 Big Al Home Services. All rights reserved. Licensed &amp; Insured.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Hamburger menu
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+    function closeMobile() {
+      mobileMenu.classList.remove('open');
+      hamburger.classList.remove('active');
+    }
+
+    // Sticky nav shadow
+    window.addEventListener('scroll', () => {
+      document.querySelector('.nav').classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Water drop animation
+    const dropsContainer = document.getElementById('drops');
+    function spawnDrop() {
+      const drop = document.createElement('div');
+      drop.className = 'drop';
+      drop.style.left = Math.random() * 100 + '%';
+      drop.style.animationDuration = (1.2 + Math.random() * 1.8) + 's';
+      drop.style.animationDelay = (Math.random() * 0.5) + 's';
+      drop.style.opacity = 0.12 + Math.random() * 0.18;
+      dropsContainer.appendChild(drop);
+      drop.addEventListener('animationend', () => drop.remove());
+    }
+    setInterval(spawnDrop, 180);
+
+    // Form submit
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('successMsg').style.display = 'block';
+      e.target.reset();
+    }
+
+    // Scroll reveal
+    const revealEls = document.querySelectorAll('.service-card, .why-point, .review-card, .gallery-card');
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (en.isIntersecting) { en.target.classList.add('revealed'); obs.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    revealEls.forEach(el => obs.observe(el));
+  </script>
+</body>
+</html>
